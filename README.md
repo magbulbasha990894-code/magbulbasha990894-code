@@ -44,4 +44,4 @@ Text labelling and classification · Translation review · Language quality chec
 
 These projects use fictional sample data and were built with AI assistance.
 
-**Contact:** malikayesha@gmail.com
+**Contact:** malikayesha7093@gmail.com
