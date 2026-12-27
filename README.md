@@ -20,7 +20,7 @@ Five years of selling maize and wheat directly to companies: billing each shipme
 
 ### Software projects
 
-| | Project | What it shows |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it shows |
 |:-:|:--|:--|
 | <img src="pictures/evidence-lab.png" width="80" alt=""> | [Benchmark Evidence Lab](https://github.com/magbulbasha990894-code/benchmark-evidence-lab) | The score rose from 16 to 18 out of 20, and the release was still blocked because a tax check had started to fail |
 | <img src="pictures/telugu-quality.png" width="80" alt=""> | [Telugu Text Quality](https://github.com/magbulbasha990894-code/telugu-text-quality) | Finds missing translations, changed numbers and repeats in pairs of translated text |
